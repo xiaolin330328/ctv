@@ -1549,6 +1549,7 @@ CCTV13,http://cdn3.101.qzz.io/163189/cctv13
 
 浙江组播源,#genre#
 《新上线组播》
+浙江温州,http://218.71.19.108:8188/udp/233.50.201.100:5140
 山西电信,http://jyb7928.host:8066/udp/239.1.1.7:8007
 浙江联通,http://jellyfin.eversouthhangzhou.com.cn:8188/rtp/233.50.201.137:5140
 浙江电信,http://zjhuct.icu:8889/udp/233.50.200.99:5140
